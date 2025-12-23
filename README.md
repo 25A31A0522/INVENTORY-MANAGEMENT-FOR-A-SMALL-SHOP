@@ -1,0 +1,2 @@
+# INVENTORY-MANAGEMENT-FOR-A-SMALL-SHOP
+C program project 
